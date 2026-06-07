@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "name": "Angular Guide"
+  },
+  {
+    "id": 2,
+    "name": "Redux Basics"
+  },
+  {
+    "id": 3,
+    "name": "Node Express Intro"
+  }
+]
